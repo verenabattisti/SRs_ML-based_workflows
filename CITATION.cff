@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "SRs_ML-based_workflows"
+abstract: >-
+  Cheminformatics and machine learning workflows (classification, regression
+  and multiclassification) for predicting the activity and selectivity of
+  sigma-1 and sigma-2 receptor (S1R, S2R) ligands.
+type: software
+repository-code: "https://github.com/lisa-lombardo/SRs_ML-based_workflows"
+authors:
+  - family-names: Lombardo
+    given-names: Lisa
+    affiliation: "Department of Chemical, Biological, Pharmaceutical and Environmental Sciences (CHIBIOFARAM), University of Messina"
+  - family-names: Battisti
+    given-names: Verena
+    affiliation: "Department of Pharmaceutical Chemistry, University of Vienna"
+    orcid: "https://orcid.org/0000-0001-9794-366X"
+  - family-names: Langer
+    given-names: Thierry
+    affiliation: "Department of Pharmaceutical Chemistry, University of Vienna"
+    orcid: "https://orcid.org/0000-0002-5242-1240"
+  - family-names: Gitto
+    given-names: Rosaria
+    affiliation: "Department of Chemical, Biological, Pharmaceutical and Environmental Sciences (CHIBIOFARAM), University of Messina"
+    orcid: "https://orcid.org/0000-0003-0002-2253"
+  - family-names: De Luca
+    given-names: Laura
+    affiliation: "Department of Chemical, Biological, Pharmaceutical and Environmental Sciences (CHIBIOFARAM), University of Messina"
+    orcid: "https://orcid.org/0000-0003-0614-5713"
+    email: laura.deluca@unime.it
+keywords:
+  - sigma receptors
+  - QSAR
+  - machine learning
+  - cheminformatics
+  - selectivity prediction
+preferred-citation:
+  type: article
+  title: "Prediction of Activity and Selectivity Profiles of Sigma Receptor Ligands Using Machine Learning Approaches"
+  authors:
+    - family-names: Lombardo
+      given-names: Lisa
+    - family-names: Battisti
+      given-names: Verena
+      orcid: "https://orcid.org/0000-0001-9794-366X"
+    - family-names: Langer
+      given-names: Thierry
+      orcid: "https://orcid.org/0000-0002-5242-1240"
+    - family-names: Gitto
+      given-names: Rosaria
+      orcid: "https://orcid.org/0000-0003-0002-2253"
+    - family-names: De Luca
+      given-names: Laura
+      orcid: "https://orcid.org/0000-0003-0614-5713"
+  journal: "Journal of Chemical Information and Modeling"
+  year: 2025
+  doi: "10.1021/acs.jcim.5c01091"
+  publisher:
+    name: "American Chemical Society"
