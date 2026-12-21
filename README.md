@@ -79,8 +79,10 @@ Lisa Lombardo, Verena Battisti, Thierry Langer, Rosaria Gitto, Laura De Luca (co
 
 ---
 
-##  License
-Include an open license (e.g., MIT) if you want others to reuse this work legally.
+## License
+The code in this repository is released under the [MIT License](LICENSE).
+
+The datasets in `data/` were compiled from ChEMBL, PubChem BioAssay, BindingDB and S2RSLDB, together with in-house compounds. Data derived from these sources remain subject to the terms of the original databases (for example, ChEMBL data is distributed under CC BY-SA 3.0). Please cite the original sources as well as the article above when reusing the data.
 
 ---
 
