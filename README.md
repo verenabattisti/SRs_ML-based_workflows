@@ -67,6 +67,18 @@ Saved `.joblib` pipelines for:
 
 ---
 
+## Citation
+If you use this code or data, please cite:
+
+Lombardo, L.; Battisti, V.; Langer, T.; Gitto, R.; De Luca, L. Prediction of Activity and Selectivity Profiles of Sigma Receptor Ligands Using Machine Learning Approaches. *J. Chem. Inf. Model.* 2025. https://doi.org/10.1021/acs.jcim.5c01091
+
+---
+
+## Authors
+Lisa Lombardo, Verena Battisti, Thierry Langer, Rosaria Gitto, Laura De Luca (corresponding author: laura.deluca@unime.it)
+
+---
+
 ##  License
 Include an open license (e.g., MIT) if you want others to reuse this work legally.
 
